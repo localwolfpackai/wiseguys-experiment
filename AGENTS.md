@@ -1,5 +1,13 @@
 # Wise Guys · Agent Instructions
 
-For Codex, Gemini, Cursor, Grok and any agent that reads `AGENTS.md`. Claude reads `CLAUDE.md` in this folder; it is the full brief, and this file does not restate it. Read it next.
+**Purpose.** Dad's Left Right Center scoreboard, one HTML file, live at https://wise-guys-experiment.vercel.app. See `README.md`.
+
+**Conventions.** No build, no dependencies. Commit on a feature branch and open a PR; never push to the default branch.
+
+**Do not touch.** It is a live site used by Dad's group on phones: keep controls 44 px or taller and body text 16 px or larger. Roster names are real people. Never open, print or commit any `.env*` file.
+
+## For the next agent here
+
+Nothing waiting.
 
 _Written by Claude, root sweep 2026-11-23._
