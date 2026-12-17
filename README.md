@@ -4,6 +4,9 @@ My dad and his buddies play Left Right Center every Wednesday. They call themsel
 
 One HTML file. No build, no dependencies, works offline.
 
+**Status:** shipped  
+**Stack:** plain HTML, CSS and JavaScript, with a canvas for the felt. Hosted on Vercel.
+
 **Live:** https://wise-guys-experiment.vercel.app  
 **Watch it run:** https://cap.so/s/h8zsn77952yh8gx
 
